@@ -1,1 +1,1 @@
-# dxc-smart-ops
+# smart-ops
